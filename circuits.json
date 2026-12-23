@@ -1,0 +1,188 @@
+{
+ "v": 1,
+ "circuits": [
+  {
+   "id": "cota-296",
+   "title": "Austin (COTA)",
+   "car": "Ferrari 296 LMGT3",
+   "note": "296 normale, pas l’Evo",
+   "rev": "1-a50be8cc6871",
+   "size": 36611630,
+   "iv": "1ce8c6ee843e6a607ce4bbd7",
+   "tag": "2be3af790eede3bfc3afe6c2dcb350e0",
+   "parts": [
+    "cota-296/1ce8c6ee.0"
+   ]
+  },
+  {
+   "id": "bahrein-296",
+   "title": "Bahreïn",
+   "car": "Ferrari 296 LMGT3",
+   "note": "296 normale, pas l’Evo",
+   "rev": "1-1c2eab0d1043",
+   "size": 39006552,
+   "iv": "712f0a7f7c1642aa4aabe68d",
+   "tag": "febb9506619dd0fc47810c6a48a52bc7",
+   "parts": [
+    "bahrein-296/712f0a7f.0"
+   ]
+  },
+  {
+   "id": "fuji-296",
+   "title": "Fuji",
+   "car": "Ferrari 296 LMGT3",
+   "note": "296 normale, pas l’Evo",
+   "rev": "1-a4c296bd937b",
+   "size": 30362826,
+   "iv": "71fed5d71312c01e5c247eac",
+   "tag": "06f63dcf0e1017f3ec6d1f49e868af9c",
+   "parts": [
+    "fuji-296/71fed5d7.0"
+   ]
+  },
+  {
+   "id": "imola-296",
+   "title": "Imola",
+   "car": "Ferrari 296 LMGT3",
+   "note": "296 normale, pas l’Evo",
+   "rev": "1-d7daccd2cb7c",
+   "size": 35950570,
+   "iv": "b43b6d4699ac6307a407ae52",
+   "tag": "5873b9bb74fe562f27a1fc92f8f1a5e6",
+   "parts": [
+    "imola-296/b43b6d46.0"
+   ]
+  },
+  {
+   "id": "interlagos-296",
+   "title": "Interlagos",
+   "car": "Ferrari 296 LMGT3",
+   "note": "296 normale, pas l’Evo",
+   "rev": "1-bfce67ff6fe9",
+   "size": 31721864,
+   "iv": "2f769186b67e2b85eee19c56",
+   "tag": "cd9fead841f03e3278e5fb510008d286",
+   "parts": [
+    "interlagos-296/2f769186.0"
+   ]
+  },
+  {
+   "id": "laguna-296",
+   "title": "Laguna Seca",
+   "car": "Ferrari 296 LMGT3",
+   "note": "296 normale, pas l’Evo",
+   "rev": "1-e60df97e18f2",
+   "size": 30297900,
+   "iv": "fbbd80e6a97e0893c980c938",
+   "tag": "6697f443f6704f3f53e16274d9103032",
+   "parts": [
+    "laguna-296/fbbd80e6.0"
+   ]
+  },
+  {
+   "id": "lemans-296",
+   "title": "Le Mans",
+   "car": "Ferrari 296 LMGT3",
+   "note": "296 normale, pas l’Evo",
+   "rev": "1-e0b674266953",
+   "size": 48543508,
+   "iv": "3d04b8c395e23da1c1747f19",
+   "tag": "75964bbe6f3a21866c0ff2e5aff5ae41",
+   "parts": [
+    "lemans-296/3d04b8c3.0",
+    "lemans-296/3d04b8c3.1"
+   ]
+  },
+  {
+   "id": "monza-296",
+   "title": "Monza",
+   "car": "Ferrari 296 LMGT3",
+   "note": "296 normale, pas l’Evo",
+   "rev": "1-aa364ad495bd",
+   "size": 36821362,
+   "iv": "e1f47db1bca63e68feb59ae9",
+   "tag": "d18263e4e918e78340b5ef023bbe01e4",
+   "parts": [
+    "monza-296/e1f47db1.0"
+   ]
+  },
+  {
+   "id": "ricard-296",
+   "title": "Paul Ricard",
+   "car": "Ferrari 296 LMGT3",
+   "note": "296 normale, pas l’Evo",
+   "rev": "1-bc2300785bb1",
+   "size": 31685225,
+   "iv": "7f6a2b3c15343d3305140198",
+   "tag": "b19cfe6cce7d009d87a12ee8519f6322",
+   "parts": [
+    "ricard-296/7f6a2b3c.0"
+   ]
+  },
+  {
+   "id": "portimao-296",
+   "title": "Portimão",
+   "car": "Ferrari 296 LMGT3",
+   "note": "296 normale, pas l’Evo",
+   "rev": "1-a2c83b494740",
+   "size": 25173110,
+   "iv": "db854c8c35676ee831b196aa",
+   "tag": "158994b621b7d53b9904ef2b7490f2e3",
+   "parts": [
+    "portimao-296/db854c8c.0"
+   ]
+  },
+  {
+   "id": "qatar-296",
+   "title": "Qatar (Losail)",
+   "car": "Ferrari 296 LMGT3",
+   "note": "296 normale, pas l’Evo",
+   "rev": "1-d64e736576ab",
+   "size": 31271696,
+   "iv": "7c69cac9dcd6825300d489cc",
+   "tag": "94aedc922cb19cb0a153223e4a224905",
+   "parts": [
+    "qatar-296/7c69cac9.0"
+   ]
+  },
+  {
+   "id": "sebring-296",
+   "title": "Sebring",
+   "car": "Ferrari 296 LMGT3",
+   "note": "296 normale, pas l’Evo",
+   "rev": "1-2a2caaa52559",
+   "size": 37604421,
+   "iv": "fb89d421858f895134288ddf",
+   "tag": "30d29a8868ab397caf1a46d2c2caa21e",
+   "parts": [
+    "sebring-296/fb89d421.0"
+   ]
+  },
+  {
+   "id": "silverstone-296",
+   "title": "Silverstone",
+   "car": "Ferrari 296 LMGT3",
+   "note": "296 normale, pas l’Evo",
+   "rev": "1-e89cfdd02de0",
+   "size": 33804202,
+   "iv": "00f19abda44e303012ddabd3",
+   "tag": "37a429dd360ee6f0f9856e339e6c7ec9",
+   "parts": [
+    "silverstone-296/00f19abd.0"
+   ]
+  },
+  {
+   "id": "spa-296",
+   "title": "Spa",
+   "car": "Ferrari 296 LMGT3 Evo",
+   "rev": "1-ca12f56a1ec6",
+   "size": 67229758,
+   "iv": "7f66e3bd88c6f556471717c8",
+   "tag": "3c824301e77bdd8ae26b20bb7274f629",
+   "parts": [
+    "spa-296/7f66e3bd.0",
+    "spa-296/7f66e3bd.1"
+   ]
+  }
+ ]
+}
