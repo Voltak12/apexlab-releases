@@ -1,0 +1,39 @@
+{
+  "version": "0.1.24",
+  "size": 181996909,
+  "sha256": "8f80b510ed27a1b78fe892c85e41e4ada5dd8f0d5956bed0e6d478b73379bfc9",
+  "parts": [
+    "v0.1.24/Apex-Lab-Setup-0.1.24.part0",
+    "v0.1.24/Apex-Lab-Setup-0.1.24.part1",
+    "v0.1.24/Apex-Lab-Setup-0.1.24.part2",
+    "v0.1.24/Apex-Lab-Setup-0.1.24.part3",
+    "v0.1.24/Apex-Lab-Setup-0.1.24.part4"
+  ],
+  "notes": "Casque : un bouton règle OpenKneeboard pour toi et te dit ce qui bloque. Nouvelle page Objectifs, avec le niveau à atteindre pour rouler en ligne. Le tour du pro sur chaque circuit téléchargé. La voix ne répète plus la même chose à tous les tours et t’explique quoi faire.",
+  "light": {
+    "file": "v0.1.24/app-0.1.24.asar.gz",
+    "size": 4465893,
+    "sha256": "4d97478a970687975c41a97f6b67c8958b74282108b42c4c3796667cff90907f",
+    "shell": "6f67d7f3f9ab492643c579e6aa81844ce0a4dcbe855df66243aa26b6e3789b9e"
+  },
+  "mac": {
+    "arm64": {
+      "parts": [
+        "v0.1.24/Apex-Lab-Mac.part0",
+        "v0.1.24/Apex-Lab-Mac.part1",
+        "v0.1.24/Apex-Lab-Mac.part2"
+      ],
+      "size": 125594006,
+      "sha256": "2f731473a66a6abed665111eb953c52a2f6e5c3488ae16ca2b32c08db857bf09"
+    },
+    "x64": {
+      "parts": [
+        "v0.1.24/Apex-Lab-Mac-Intel.part0",
+        "v0.1.24/Apex-Lab-Mac-Intel.part1",
+        "v0.1.24/Apex-Lab-Mac-Intel.part2"
+      ],
+      "size": 131678945,
+      "sha256": "f8e64e083313c97b127650d53566ce7b74f36d215c32b640f66b09ccf6f365a4"
+    }
+  }
+}
